@@ -1,8 +1,11 @@
 {
-  "name": "openbim-mcp",
+  "name": "@iflow-mcp/openbim-mcp",
   "version": "1.0.0",
   "type": "module",
   "main": "main.ts",
+  "bin": {
+    "openbim-mcp": "main.ts"
+  },
   "scripts": {},
   "keywords": [],
   "author": "Helen Kwok",
@@ -11,7 +14,7 @@
     "@modelcontextprotocol/sdk": "^1.16.0",
     "@thatopen/fragments": "^3.1.2",
     "@types/node": "^24.1.0",
-    "web-ifc": "^0.0.69",
+    "web-ifc": "^0.0.72",
     "zod": "^3.25.67"
   }
 }
