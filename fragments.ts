@@ -1,6 +1,6 @@
 import * as FRAGS from '@thatopen/fragments';
 import fs from 'fs'
-import { safeRegExp } from './utils';
+import { safeRegExp } from './utils.js';
 
 export const convertIfcToFragment = async (
   inputPath: string,
