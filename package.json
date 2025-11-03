@@ -1,12 +1,19 @@
 {
   "name": "@iflow-mcp/openbim-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
-  "main": "main.ts",
+  "main": "dist/main.js",
   "bin": {
-    "openbim-mcp": "main.ts"
+    "openbim-mcp": "dist/main.js"
   },
-  "scripts": {},
+  "files": [
+    "dist/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
   "keywords": [],
   "author": "Helen Kwok",
   "description": "openBIM MCP Server",
@@ -16,5 +23,8 @@
     "@types/node": "^24.1.0",
     "web-ifc": "^0.0.72",
     "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
   }
 }
